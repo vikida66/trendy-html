@@ -1,0 +1,614 @@
+/* Global CSS Variables (Root) */
+:root {
+    --color-primary: #0B2240;
+    --color-secondary: #345DAE;
+    --color-accent: #C5A059;
+    --color-accent-hover: #A88544;
+    --color-light-blue: #A5ADC4;
+    --color-light-gray: #D8DEE1;
+    --color-white: #ffffff;
+    --color-text: #333333;
+    --color-text-light: #666666;
+    --color-bg-light: #f8f9fa;
+
+    --font-serif: 'Cormorant Garamond', serif;
+    --font-sans: 'Montserrat', sans-serif;
+}
+
+body {
+    font-size: 1.2rem;
+    font-family: var(--font-sans);
+    color: var(--color-text);
+    line-height: 1.6;
+    background-color: var(--color-white);
+    overflow-x: hidden;
+}
+
+/* Typography Rules */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.serif-title {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    text-transform: uppercase;
+    color: var(--color-primary);
+    line-height: 0.95;
+}
+
+h2 {
+    font-family: var(--font-serif);
+    font-size: 110px;
+    color: var(--color-accent);
+    text-transform: uppercase;
+    font-weight: 400;
+    letter-spacing: 2px;
+    line-height: 0.95;
+    position: relative;
+}
+
+p,
+.sans-text {
+    font-family: var(--font-sans);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+/* Custom Container */
+.custom-container {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+/* Component Specifics */
+.section-label {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    color: var(--color-secondary);
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.divider {
+    height: 2px;
+    width: 60px;
+    background-color: var(--color-accent);
+}
+
+/* Buttons */
+.btn-outline-gold {
+    border: 2px solid var(--color-accent);
+    color: var(--color-accent);
+    padding: 12px 30px;
+    font-family: var(--font-sans);
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    background: transparent;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.btn-outline-gold:hover {
+    background-color: var(--color-accent);
+    color: var(--color-white);
+    text-decoration: none;
+}
+
+/* Spacing */
+.section-padding {
+    padding: 120px 0;
+}
+
+/* Decorative Frames & Overlays */
+.accent-frame-container {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+
+.decorative-outline {
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    width: 100%;
+    height: 100%;
+    border: 2px solid var(--color-accent);
+    z-index: 1;
+    /* Sits behind the image */
+    pointer-events: none;
+}
+
+.featured-image {
+    position: relative;
+    z-index: 2;
+    /* Sits on top of the frame */
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+.box-shadow-navy {
+    box-shadow: 20px 20px 0px var(--color-primary);
+}
+
+/* Header & Navigation */
+.site-header {
+    z-index: 1030;
+    transition: all 0.3s ease;
+    background-color: var(--color-white);
+}
+
+/* Top Tier */
+.top-bar {
+    background-color: var(--color-primary);
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    transition: max-height 0.4s ease, padding 0.4s ease, opacity 0.4s ease;
+    max-height: 100px;
+    overflow: hidden;
+    opacity: 1;
+}
+
+/* Scrolled State */
+.header-scrolled .top-bar {
+    max-height: 0;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    opacity: 0;
+    border: none;
+}
+
+.header-scrolled .site-navbar {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.top-bar .phone-link {
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.top-bar .text-gold {
+    color: var(--color-accent) !important;
+}
+
+.social-icon {
+    color: var(--color-accent);
+    margin-left: 20px;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+    color: var(--color-white);
+}
+
+/* Navbar */
+.site-navbar {
+    padding-top: 15px;
+    padding-bottom: 15px;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+.site-header.header-scrolled .site-navbar {
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.site-navbar .navbar-brand {
+    color: var(--color-primary);
+    font-family: var(--font-serif);
+    font-size: 2rem;
+    letter-spacing: 1px;
+}
+
+.site-navbar .nav-link {
+    color: var(--color-primary) !important;
+    font-family: var(--font-sans);
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    transition: color 0.3s ease;
+}
+
+.site-navbar .nav-link:hover,
+.site-navbar .nav-link:focus {
+    color: var(--color-accent) !important;
+}
+
+/* Custom Hamburger Menu */
+.custom-toggler {
+    border: none;
+    background: transparent;
+    padding: 0;
+    width: 30px;
+    height: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.custom-toggler:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.hamburger-line {
+    display: block;
+    width: 30px;
+    height: 2px;
+    background-color: var(--color-primary);
+    border-radius: 2px;
+    transition: all 0.3s ease-in-out;
+}
+
+.custom-toggler[aria-expanded="true"] .hamburger-line:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+}
+
+.custom-toggler[aria-expanded="true"] .hamburger-line:nth-child(2) {
+    opacity: 0;
+}
+
+.custom-toggler[aria-expanded="true"] .hamburger-line:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+}
+
+/* Language Switcher */
+.language-switcher.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.language-switcher .lang-link {
+    color: var(--color-primary);
+    font-family: var(--font-sans);
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 0.95rem;
+    padding-bottom: 15px;
+    margin-bottom: -15px;
+}
+
+.language-switcher .dropdown-menu {
+    min-width: 5rem;
+    padding: 0.5rem 0;
+    margin-top: 15px;
+    left: -20px;
+    border: none;
+    border-radius: 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.language-switcher .dropdown-item {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    color: var(--color-primary);
+    font-size: 0.90rem;
+    text-align: left;
+    padding: 0.5rem 1.5rem;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.language-switcher .dropdown-item:hover {
+    background-color: var(--color-white);
+    color: var(--color-accent-hover);
+}
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    min-height: 850px;
+    width: 100%;
+    overflow: hidden;
+    background-color: var(--color-white);
+    padding-top: 120px;
+    /* clearance for nav */
+}
+
+.hero-image-bg {
+    position: absolute;
+    top: 32%;
+    right: 0;
+    left: max(35vw, calc(50vw - 800px + 450px));
+    /* Never goes over text */
+    height: 68%;
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+}
+
+.hero-massive-text {
+    font-family: var(--font-serif);
+    font-size: 130px;
+    line-height: 0.95;
+    color: var(--color-accent);
+    text-transform: uppercase;
+    font-weight: 400;
+    letter-spacing: 0;
+    position: relative;
+    z-index: 2;
+    margin-bottom: 65px;
+}
+
+.hero-massive-text span {
+    display: block;
+}
+
+.hero-content {
+    padding-top: 80px;
+}
+
+.hero-divider {
+    height: 2px;
+    width: 50%;
+    background-color: var(--color-accent);
+}
+
+/* Cleopatra Section */
+.cleopatra-section {
+    background-color: var(--color-white);
+    overflow: hidden;
+}
+
+.cleopatra-bg-left {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: max(35vw, calc(50vw - 800px + 450px));
+    height: 100%;
+    background-color: var(--color-primary);
+    z-index: 1;
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cleopatra-bg-left.active {
+    transform: scaleX(1);
+}
+
+.cleopatra-massive-text {
+    position: relative;
+    z-index: 5;
+}
+
+#cleopatraCarousel .carousel-item img {
+    aspect-ratio: 4 / 3;
+    max-height: 600px;
+    object-fit: cover;
+}
+
+.completion-text {
+    position: absolute;
+    right: -30px;
+    bottom: 0;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    color: #A3A3A3;
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    z-index: 5;
+}
+
+.amenities-list li {
+    position: relative;
+    padding-left: 2rem;
+    margin-bottom: 15px;
+    font-family: var(--font-sans);
+    font-size: 1.2rem;
+    color: var(--color-text);
+}
+
+.amenities-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 7px;
+    width: 12px;
+    height: 12px;
+    border: 2px solid var(--color-accent);
+    transform: rotate(45deg);
+}
+
+.btn-double-outline {
+    display: inline-block;
+    padding: 15px 35px;
+    font-family: var(--font-sans);
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: var(--color-accent);
+    text-transform: uppercase;
+    text-decoration: none;
+    position: relative;
+    border: 1px solid var(--color-accent);
+    background: transparent;
+    transition: all 0.3s ease;
+}
+
+.btn-double-outline::before {
+    content: '';
+    position: absolute;
+    top: -6px;
+    bottom: -6px;
+    left: -6px;
+    right: -6px;
+    border: 1px solid var(--color-accent);
+    transition: all 0.3s ease;
+}
+
+.btn-double-outline:hover {
+    color: var(--color-white);
+    background: var(--color-accent);
+    text-decoration: none;
+}
+
+.btn-double-outline:hover::before {
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+/* Trendy Nova Layout */
+.nova-block {
+    margin-top: 50px;
+    margin-bottom: 100px;
+}
+
+.nova-title {
+    margin-left: 5%;
+    z-index: 5;
+}
+
+.z-index-1 {
+    z-index: 1;
+}
+
+.z-index-3 {
+    z-index: 3;
+}
+
+.nova-project-name {
+    font-family: var(--font-serif);
+    font-size: 1.4rem;
+}
+
+.block-1 {
+    position: relative;
+    z-index: 1;
+    margin-top: -100px;
+}
+
+.nova-img-1 {
+    height: 650px;
+    object-fit: cover;
+}
+
+.nova-col-2 {
+    margin-left: -5%;
+    margin-top: 150px;
+}
+
+.nova-img-2 {
+    height: 550px;
+    object-fit: cover;
+}
+
+.nova-col-3 {
+    margin-top: 50px;
+}
+
+.nova-img-3 {
+    height: 350px;
+    object-fit: cover;
+}
+
+.nova-text {
+    font-family: var(--font-serif);
+    font-size: 1.25rem;
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+.nova-gold-lines {
+    position: absolute;
+    bottom: -150px;
+    left: 0;
+    width: 100%;
+    height: 150px;
+}
+
+.nova-line-v {
+    position: absolute;
+    left: 50%;
+    top: -50px;
+    width: 1.5px;
+    height: 150px;
+    background-color: var(--color-accent);
+}
+
+.nova-line-h {
+    position: absolute;
+    left: 45%;
+    bottom: 50px;
+    right: -15px;
+    height: 1.5px;
+    background-color: var(--color-accent);
+}
+
+/* About Section */
+.about-title {
+    font-size: 4.5rem;
+}
+
+/* Footer */
+.site-footer {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 100px 0 40px;
+}
+
+.site-footer h5 {
+    color: var(--color-white);
+    font-family: var(--font-sans);
+    font-weight: 600;
+    letter-spacing: 1px;
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+}
+
+.site-footer p,
+.site-footer a {
+    color: var(--color-light-gray);
+    font-family: var(--font-sans);
+}
+
+.site-footer a:hover {
+    color: var(--color-accent);
+    text-decoration: none;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 30px;
+    margin-top: 80px;
+    font-size: 0.9rem;
+}
+
+.footer-logo {
+    font-family: var(--font-serif);
+    font-size: 3rem;
+    color: var(--color-white) !important;
+}
+
+.contact-info-list {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-info-list li {
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: flex-start;
+}
+
+.contact-info-list i {
+    color: var(--color-accent);
+    margin-right: 15px;
+    margin-top: 5px;
+}

@@ -1,0 +1,160 @@
+/* Media Queries for Trend Alanya */
+
+/* Styles Extracted from HTML Inline Styles */
+.lang-chevron {
+  font-size: 0.7rem;
+}
+
+.hero-bg-image {
+  background-image: url('../img/tac-hero-1.jpg');
+}
+
+.z-index-2 {
+  z-index: 2;
+}
+
+.outline-offset {
+  top: 20px;
+  left: 20px;
+}
+
+.about-featured-img {
+  object-fit: cover;
+  height: 600px;
+}
+
+/* Extra Large Devices, Ultra Wide Screens */
+@media (min-width: 1600px) {
+  .hero-massive-text {
+    font-size: 150px;
+  }
+}
+
+/* Large Devices, Wide Screens */
+@media only screen and (max-width : 1200px) {
+  .hero-massive-text {
+    font-size: 100px;
+  }
+
+  .about-title {
+    font-size: 3.5rem;
+  }
+
+  h2 {
+    font-size: 80px;
+  }
+}
+
+/* Medium Devices, Desktops */
+@media only screen and (max-width : 992px) {
+  .hero-section {
+    height: auto;
+    min-height: auto;
+    padding-top: 130px;
+    padding-bottom: 50px;
+    display: block;
+  }
+
+  .hero-massive-text {
+    font-size: 80px;
+    margin-top: 0;
+    margin-bottom: 30px;
+  }
+
+  .hero-image-bg {
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    width: 100%;
+    height: 500px;
+  }
+
+  .hero-content {
+    padding-top: 40px;
+  }
+
+  h2 {
+    font-size: 60px;
+    white-space: normal;
+  }
+
+  .cleopatra-bg-left {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 280px;
+    transform: scaleX(1) !important;
+    transition: none !important;
+  }
+
+  .completion-text {
+    right: auto;
+    left: 0;
+    bottom: -30px;
+    writing-mode: horizontal-tb;
+    transform: none;
+  }
+
+  .section-padding {
+    padding: 80px 0;
+  }
+}
+
+/* Small Devices, Tablets */
+@media only screen and (max-width : 768px) {
+  .hero-massive-text {
+    font-size: 60px;
+  }
+
+  .about-title {
+    font-size: 2.5rem;
+  }
+
+  .nova-title {
+    margin-left: 0;
+  }
+
+  .nova-col-2 {
+    margin-left: 0;
+    margin-top: 30px;
+  }
+
+  .nova-col-3 {
+    margin-top: 30px;
+  }
+
+  .nova-img-1,
+  .nova-img-2,
+  .nova-img-3 {
+    height: 400px;
+  }
+
+  .hero-image-bg {
+    height: 400px;
+  }
+
+  .site-footer {
+    padding: 60px 0 30px;
+  }
+}
+
+/* Extra Small Devices, Phones */
+@media only screen and (max-width : 576px) {
+  .hero-massive-text {
+    font-size: 60px;
+  }
+
+  .hero-image-bg {
+    height: 300px;
+  }
+
+  .section-padding {
+    padding: 60px 0;
+  }
+
+  .cleopatra-content {
+    padding: 2rem 1.5rem;
+  }
+}
