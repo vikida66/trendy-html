@@ -10,8 +10,8 @@ window.addEventListener('scroll', function () {
 
 // Cleopatra Column Scroll Animation
 document.addEventListener('DOMContentLoaded', function() {
-    const cleopatraProjectSection = document.getElementById('projects');
-    const bgLeft = document.querySelector('#projects .cleopatra-bg-left');
+    const cleopatraProjectSection = document.querySelector('.cleopatra-section');
+    const bgLeft = document.querySelector('.cleopatra-section .cleopatra-bg-left');
     
     if (cleopatraProjectSection && bgLeft) {
         const observer = new IntersectionObserver((entries) => {

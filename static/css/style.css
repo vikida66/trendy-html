@@ -32,22 +32,25 @@ h4,
 h5,
 h6,
 .serif-title {
+    color: var(--color-accent);
     font-family: var(--font-serif);
-    font-weight: 500;
+    font-weight: 400;
     text-transform: uppercase;
-    color: var(--color-primary);
     line-height: 0.95;
 }
 
 h2 {
-    font-family: var(--font-serif);
     font-size: 110px;
-    color: var(--color-accent);
     text-transform: uppercase;
-    font-weight: 400;
     letter-spacing: 2px;
     line-height: 0.95;
     position: relative;
+}
+
+h4 {
+    color: var(--color-accent);
+    font-size: 30px;
+    font-weight: 500;
 }
 
 p,
@@ -78,7 +81,7 @@ p,
 
 .divider {
     height: 2px;
-    width: 60px;
+    width: 30%;
     background-color: var(--color-accent);
 }
 
@@ -329,12 +332,9 @@ p,
 }
 
 .hero-massive-text {
-    font-family: var(--font-serif);
     font-size: 130px;
     line-height: 0.95;
-    color: var(--color-accent);
     text-transform: uppercase;
-    font-weight: 400;
     letter-spacing: 0;
     position: relative;
     z-index: 2;
@@ -383,7 +383,10 @@ p,
     z-index: 5;
 }
 
-#cleopatraCarousel .carousel-item img {
+#cleopatraCarousel .carousel-item img,
+#novaCarousel .carousel-item img,
+#suitesCarousel .carousel-item img,
+#gardenCarousel .carousel-item img {
     aspect-ratio: 4 / 3;
     max-height: 600px;
     object-fit: cover;
@@ -428,7 +431,7 @@ p,
     display: inline-block;
     padding: 15px 35px;
     font-family: var(--font-sans);
-    font-weight: 600;
+    font-weight: 500;
     font-size: 1.1rem;
     color: var(--color-accent);
     text-transform: uppercase;
@@ -442,10 +445,10 @@ p,
 .btn-double-outline::before {
     content: '';
     position: absolute;
-    top: -6px;
-    bottom: -6px;
-    left: -6px;
-    right: -6px;
+    top: 5px;
+    bottom: 5px;
+    left: 5px;
+    right: 5px;
     border: 1px solid var(--color-accent);
     transition: all 0.3s ease;
 }
@@ -465,8 +468,7 @@ p,
 
 /* Trendy Nova Layout */
 .nova-block {
-    margin-top: 50px;
-    margin-bottom: 100px;
+    /*margin-bottom: 100px;*/
 }
 
 .nova-title {
@@ -499,13 +501,15 @@ p,
 }
 
 .nova-col-2 {
-    margin-left: -5%;
     margin-top: 150px;
 }
 
 .nova-img-2 {
     height: 550px;
     object-fit: cover;
+    margin-left: -15%;
+    width: 115% !important;
+    max-width: none;
 }
 
 .nova-col-3 {
@@ -515,6 +519,8 @@ p,
 .nova-img-3 {
     height: 350px;
     object-fit: cover;
+    margin-left: 0;
+    max-width: none;
 }
 
 .nova-text {
@@ -536,24 +542,269 @@ p,
     position: absolute;
     left: 50%;
     top: -50px;
-    width: 1.5px;
+    width: 2px;
     height: 150px;
     background-color: var(--color-accent);
+    z-index: 5;
 }
 
 .nova-line-h {
     position: absolute;
-    left: 45%;
+    width: calc(83.4% + 15px);
     bottom: 50px;
     right: -15px;
-    height: 1.5px;
+    height: 2px;
     background-color: var(--color-accent);
 }
 
-/* About Section */
-.about-title {
-    font-size: 4.5rem;
+/* Connecting Lines to Suites */
+.nova-line-v-down {
+    position: absolute;
+    right: -15px;
+    top: 100px;
+    width: 2px;
+    height: 200px;
+    background-color: var(--color-accent);
 }
+
+.nova-line-h-back {
+    position: absolute;
+    right: -15px;
+    top: 300px;
+    width: 200px;
+    height: 2px;
+    background-color: var(--color-accent);
+    z-index: 10;
+}
+
+.nova-line-v-left {
+    position: absolute;
+    left: 16.6%;
+    top: 100px;
+    width: 2px;
+    height: 250px;
+    background-color: var(--color-accent);
+}
+
+/* Trendy Suites Layout */
+.suites-block {
+    margin-top: 100px;
+}
+
+.suites-img-1 {
+    height: 400px;
+    object-fit: cover;
+    margin-top: 100px;
+}
+
+.suites-col-2 {
+    margin-top: 200px;
+}
+
+.suites-img-2 {
+    height: 600px;
+    object-fit: cover;
+    margin-left: -15%;
+    width: 115% !important;
+    max-width: none;
+}
+
+.suites-col-3 {
+    margin-left: 0;
+    margin-top: -50px;
+}
+
+.suites-img-3 {
+    height: 500px;
+    object-fit: cover;
+    margin-left: -15%;
+}
+
+/* Connecting Lines from Suites to Garden */
+.suites-gold-lines {
+    position: absolute;
+    bottom: -150px;
+    left: 0;
+    width: 100%;
+    height: 150px;
+}
+
+.suites-line-v {
+    position: absolute;
+    left: 49.85%;
+    top: -50px;
+    width: 2px;
+    height: 100px;
+    background-color: var(--color-accent);
+}
+
+.suites-line-h {
+    position: absolute;
+    left: 16.6%;
+    top: 50px;
+    width: 33.4%;
+    height: 2px;
+    background-color: var(--color-accent);
+}
+
+.suites-line-v-down {
+    position: absolute;
+    left: 16.6%;
+    top: 50px;
+    width: 2px;
+    height: 300px;
+    background-color: var(--color-accent);
+}
+
+/* Trendy Garden Layout */
+.garden-block {
+    margin-top: 100px;
+}
+
+.garden-col-1 {
+    margin-top: 50px;
+}
+
+.garden-img-1 {
+    height: 500px;
+    object-fit: cover;
+}
+
+.garden-col-2 {
+    margin-top: 150px;
+}
+
+.garden-img-2 {
+    height: 600px;
+    object-fit: cover;
+    margin-left: -15%;
+    width: 115% !important;
+    max-width: none;
+}
+
+.garden-col-3 {
+    margin-top: 0;
+}
+
+.garden-img-3 {
+    height: 400px;
+    object-fit: cover;
+    margin-left: -15%;
+    width: 120% !important;
+    max-width: none;
+}
+
+.garden-gold-line {
+    position: absolute;
+    bottom: -150px;
+    left: 50%;
+    width: 2px;
+    height: 150px;
+    background-color: var(--color-accent);
+}
+
+/* Who We Are Section */
+.who-section {
+    background-color: var(--color-white);
+}
+
+.who-image-wrapper {
+    margin-top: 150px;
+    margin-bottom: 60px;
+    margin-left: 60px;
+    margin-right: 0;
+}
+
+.who-navy-block {
+    position: absolute;
+    bottom: -60px;
+    left: -60px;
+    width: 250px;
+    height: 400px;
+    background-color: var(--color-primary);
+    z-index: 1;
+}
+
+.who-gold-frame {
+    position: absolute;
+    top: -30px;
+    left: -30px;
+    right: -30px;
+    bottom: -30px;
+    z-index: 2;
+}
+
+.who-gold-frame .frame-top {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: calc(100% + 40px);
+    /* Safely stops before text */
+    height: 2px;
+    background-color: var(--color-accent);
+}
+
+.who-gold-frame .frame-left {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 2px;
+    background-color: var(--color-accent);
+}
+
+.who-gold-frame .frame-bottom {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background-color: var(--color-accent);
+}
+
+.who-gold-frame .frame-right {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    height: 50%;
+    width: 2px;
+    background-color: var(--color-accent);
+}
+
+.who-title-wrapper {
+    position: relative;
+    margin-top: 72px;
+    /* Restore perfect middle intersection */
+}
+
+.who-title {
+    font-family: var(--font-serif);
+    font-size: 6rem;
+    font-weight: 500;
+    color: var(--color-accent);
+    line-height: 1;
+    white-space: nowrap;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.who-divider {
+    width: 150px;
+    height: 2px;
+    background-color: var(--color-accent);
+    margin-left: auto;
+    margin-right: 0;
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+.who-text {
+    font-family: var(--font-sans);
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: var(--color-text);
+}
+
 
 /* Footer */
 .site-footer {

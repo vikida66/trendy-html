@@ -100,6 +100,47 @@
   .section-padding {
     padding: 80px 0;
   }
+
+  .nova-col-2,
+  .nova-col-3,
+  .suites-col-2,
+  .suites-col-3,
+  .garden-col-2 {
+    margin-top: 0;
+  }
+
+  .nova-img-2,
+  .suites-img-1,
+  .suites-img-2,
+  .suites-img-3,
+  .garden-img-2,
+  .garden-img-3 {
+    margin-top: 0;
+    margin-left: 0;
+    width: 100% !important;
+  }
+
+  /* Who We Are Mobile */
+  .who-image-wrapper {
+    margin-top: 40px;
+    margin-left: 0;
+    margin-bottom: 20px;
+  }
+  .who-title-wrapper {
+    margin-top: 0;
+    margin-left: 0;
+    left: 0;
+  }
+  .who-title {
+    font-size: 3rem;
+  }
+  .who-divider {
+    margin-left: auto;
+    width: 100px;
+  }
+  .who-gold-frame .frame-top {
+    width: 100%;
+  }
 }
 
 /* Small Devices, Tablets */
@@ -129,6 +170,48 @@
   .nova-img-2,
   .nova-img-3 {
     height: 400px;
+  }
+
+  .suites-block {
+    margin-top: 50px;
+  }
+
+  .suites-img-1,
+  .suites-img-2,
+  .suites-img-3 {
+    height: 400px;
+    margin-top: 0;
+  }
+
+  .suites-col-2,
+  .suites-col-3 {
+    margin-left: 0;
+    margin-top: 30px;
+  }
+
+  .suites-gold-line,
+  .suites-gold-lines,
+  .nova-line-v-down,
+  .nova-line-h-back,
+  .nova-line-v-left {
+    display: none;
+  }
+
+  .garden-block {
+    margin-top: 50px;
+  }
+
+  .garden-col-2,
+  .garden-col-3 {
+    margin-left: 0;
+    margin-top: 30px;
+  }
+
+  .garden-img-1,
+  .garden-img-2,
+  .garden-img-3 {
+    height: 400px;
+    margin-top: 0;
   }
 
   .hero-image-bg {
